@@ -1,4 +1,4 @@
-# GSoD 2020 Proposal (Performance Co-Pilot)
+#  (Performance Co-Pilot)
 
 **CONTACT INFORMATION**  
 Name: Arzoo  
